@@ -4,7 +4,7 @@ import re
 import zipfile
 from pathlib import Path
 roots=['region_changer','tests','scripts','docs','licenses','.github','screenshots']
-files=[Path(p) for p in ['app.py','README.md','README_KR.md','LICENSE','THIRD_PARTY_NOTICES.md','SECURITY.md','CONTRIBUTING.md','CHANGELOG.md','requirements.txt','requirements-dev.txt','pyproject.toml','.gitignore','.gitattributes']]
+files=[Path(p) for p in ['app.py','README.md','README_KR.md','README_EN.md','DISCLAIMER.md','LICENSE','THIRD_PARTY_NOTICES.md','SECURITY.md','CONTRIBUTING.md','CHANGELOG.md','requirements.txt','requirements-dev.txt','pyproject.toml','.gitignore','.gitattributes']]
 for root in roots:
     files.extend(p for p in Path(root).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix!='.pyc')
 patterns=[rb'-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----',rb'ssh-rsa [A-Za-z0-9+/]{100,}',rb'(?i)(?:[0-9a-f]{2}:){5}[0-9a-f]{2}']

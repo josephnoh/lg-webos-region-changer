@@ -7,7 +7,7 @@ This is a preview build. On 2026-12-13, the owner authorized discovery and read-
 | Standalone macOS GUI | PySide6 app bundles for arm64 and x86_64; no user Python install | Apple Developer ID signing/notarization |
 | Apple Silicon | Native Cocoa simulator launch and rendering | Authenticated TV inspection (SSH currently refused) |
 | Intel | x86_64 Cocoa launch under Rosetta; tests pass under x86_64 Python | Physical Intel Mac validation |
-| Windows | Portable GUI/SSH core and manual CI preview workflow | No Windows package built or tested here |
+| Windows | Portable GUI/SSH core and manual CI preview workflow | No Windows GUI package offered; core tests only |
 | TV IP discovery | Bounded SSDP search successfully found the real TV; public UPnP description confirmed its model; manual fallback available | Packaged GUI LAN-permission flow remains untested |
 | Model/webOS/firmware | Read APIs, release file and nyx fallback; unknown values block writes | Validate returned formats on TV |
 | Root status | Authenticated UID check | First real connection |
@@ -19,7 +19,7 @@ This is a preview build. On 2026-12-13, the owner authorized discovery and read-
 | Verification | Configd + SettingsService + SDX country/group/host; three reads | Long-term persistence, cold boot, app availability and playback |
 | Korean/English | Switchable GUI and two READMEs; simulator UI workflow passed | Some technical error/log strings remain English |
 | Privacy | No transcript, keys or personal endpoints in source; allowlisted anonymous export | Review any future device test evidence before publication |
-| Public source | MIT code, third-party notices, tests, build and manual CI scripts | Physical-device validation before a stable release |
+| Public source | CC0-dedicated own code, third-party notices, tests, build and manual CI scripts | Physical-device validation before a stable release |
 | APP/DMG | Ad-hoc signed bundles; DMGs, app ZIPs, SHA256 manifest | Gatekeeper behavior with an internet-downloaded release and notarization |
 
 ## Automated evidence
@@ -48,3 +48,11 @@ For a later authorized test, start with **Connect & inspect** using the owner's 
 The 0.1.0 local installers used Python 3.10.4 and are excluded from public release assets. Version 0.1.1 public macOS previews are built with maintained Python 3.13 on GitHub runners. Source publication was authorized on 2026-12-14; the workflow and release pages record exact build results and runtime versions.
 
 During public preparation the dependency audit found issues in the earlier Paramiko/cryptography pins. They were upgraded to Paramiko 5.0.0 and cryptography 51.0.1; the new runtime requirement audit reported no known vulnerabilities. This is a package-database check, not a complete audit of the application or OS libraries. Default SSH keeps modern algorithms. Opt-in macOS legacy RSA uses built-in OpenSSH, an existing unencrypted key and a strictly pinned temporary known_hosts file; it remains physically unverified.
+
+## Public CI and packaging
+
+GitHub run 49196366713 completed successfully: 52 tests passed on both macOS architectures; Windows passed 49 tests and skipped 3 POSIX-only secure-file tests for the macOS-only legacy backend. The default Windows code path rejects that backend; no Windows GUI binary is offered.
+
+## Public artifact minimum OS
+
+The bundled Qt Python binding declares macOS 15.0 even though the Qt framework itself declares 13.0. Public 0.1.1 installers therefore require **macOS 15 or later**. CI-built application binaries retain their matching license inventory; final local packaging only corrects the minimum-OS metadata, re-signs the app ad-hoc and creates the public images. The release provenance file records the CI source and packaging commit.

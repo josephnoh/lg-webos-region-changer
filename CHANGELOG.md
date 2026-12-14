@@ -2,6 +2,9 @@
 
 ## 0.1.1 — 2026-12-14
 
+- Made Korean the default README and added README_EN.md.
+- Dedicated independently authored work under CC0 1.0 and added bilingual user-risk/no-warranty/liability notices, preserving third-party rights.
+
 - Added conditional Developer Mode/Homebrew Channel onboarding and Korean/English installation guides.
 - Distinguished unknown/existing/no Root and app installation from the root SSH required for country changes.
 - Added upstream setup links that open only on explicit user action; no automatic TV installation or rooting.

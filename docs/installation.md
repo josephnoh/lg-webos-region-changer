@@ -1,12 +1,12 @@
 # Installation and TV preparation
 
-[한국어](installation_KR.md) · [Project overview](../README.md) · [Download v0.1.1](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1)
+[한국어](installation_KR.md) · [Project overview](../README_EN.md) · [Download v0.1.1](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1)
 
 This guide separates installing the Mac app from preparing access to the TV. You can install and open the Mac app without modifying a TV. Country changes require **authorized root SSH**, not just an installed Homebrew icon or a Developer Mode account.
 
 ## Install the Mac app
 
-1. Check **Apple menu → About This Mac**. Use the `arm64.dmg` download for an Apple chip, or `x86_64.dmg` for an Intel processor. macOS 13 or later is required.
+1. Check **Apple menu → About This Mac**. Use the `arm64.dmg` download for an Apple chip, or `x86_64.dmg` for an Intel processor. macOS 15 or later is required.
 2. Download from the project's [v0.1.1 release](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1). Open the DMG and drag the app into Applications. An APP ZIP is an alternative; source archives are for developers. `SHA256SUMS.txt` lists the release file checksums.
 3. Open the app from Applications. The preview is ad-hoc signed and **not notarized by Apple**. After verifying the source, use **System Settings → Privacy & Security → Open Anyway** if macOS offers that option. You do not need to disable macOS security globally.
 4. Allow local-network access if macOS asks. Keep the TV powered on and connect both devices to the same private IPv4 network. Guest networks, wireless client isolation and VPN routing can interfere.

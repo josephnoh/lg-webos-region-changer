@@ -1,12 +1,12 @@
 # 설치 및 TV 준비
 
-[English](installation.md) · [프로젝트 소개](../README_KR.md) · [v0.1.1 다운로드](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1)
+[English](installation.md) · [프로젝트 소개](../README.md) · [v0.1.1 다운로드](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1)
 
 Mac 앱 설치와 TV 접속 준비는 별개입니다. 앱을 설치하고 여는 것만으로 TV가 변경되지는 않습니다. 국가 변경에는 **사용 권한이 있는 Root SSH 연결**이 필요합니다. Homebrew 아이콘이나 Developer Mode 계정이 있다는 사실만으로 준비가 끝난 것은 아닙니다.
 
 ## Mac 앱 설치
 
-1. **Apple 메뉴 → 이 Mac에 관하여**에서 칩을 확인합니다. Apple 칩은 `arm64.dmg`, Intel 프로세서는 `x86_64.dmg`를 받습니다. macOS 13 이상이 필요합니다.
+1. **Apple 메뉴 → 이 Mac에 관하여**에서 칩을 확인합니다. Apple 칩은 `arm64.dmg`, Intel 프로세서는 `x86_64.dmg`를 받습니다. macOS 15 이상이 필요합니다.
 2. [v0.1.1 릴리스](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1)에서 DMG를 내려받아 열고, 앱을 Applications에 복사합니다. APP ZIP도 사용할 수 있습니다. 소스 압축 파일은 개발자용입니다. `SHA256SUMS.txt`는 배포 파일의 체크섬 목록입니다.
 3. Applications에서 앱을 실행합니다. 미리보기 앱은 임시 서명 상태이며 **Apple 공증을 받지 않았습니다**. 출처를 확인한 후 macOS가 안내하면 **시스템 설정 → 개인정보 보호 및 보안 → 그래도 열기**를 사용합니다. macOS 보안 기능 전체를 끌 필요는 없습니다.
 4. 로컬 네트워크 권한을 요청하면 허용합니다. TV 전원을 켜고 두 기기를 같은 공유기의 사설 IPv4 네트워크에 연결합니다. 게스트 Wi-Fi, 기기 간 통신 차단, VPN 경로가 연결에 영향을 줄 수 있습니다.

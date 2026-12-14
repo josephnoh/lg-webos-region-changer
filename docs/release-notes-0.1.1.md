@@ -1,6 +1,8 @@
 # 0.1.1 Experimental Preview
 
-Standalone service-country GUI for macOS Apple Silicon and Intel. Read the installation guide before connecting: Developer Mode and Homebrew Channel are conditional setup paths, and neither app alone establishes the root SSH required for country changes. Do not reinstall Developer Mode on an already/potentially rooted TV.
+Standalone service-country GUI for Apple Silicon and Intel on **macOS 15 or later**. 한국어가 기본 안내 언어이며 [English README](https://github.com/josephnoh/lg-webos-region-changer/blob/main/README_EN.md)도 제공합니다.
+
+Read the installation guide before connecting: Developer Mode and Homebrew Channel are conditional setup paths, and neither app alone establishes the root SSH required for country changes. Do not reinstall Developer Mode on an already/potentially rooted TV.
 
 This preview adds Korean/English first-use and installation guidance, existing-root recovery guidance, explicit upstream documentation links, and public-source/build documentation. It does not automatically install either TV app, run a rooting tool, enable SSH, or reboot the TV.
 
@@ -15,4 +17,4 @@ Known limitations:
 - Windows has automated core tests only; no Windows application is offered in this release.
 - The local 0.1.0 binaries used an obsolete runtime and are not distributed publicly. Public 0.1.1 macOS previews are built with maintained Python 3.13 on GitHub-hosted runners.
 
-Source code is MIT; bundled dependency licenses and notices are inside the app. Root tools and LG firmware are not bundled. See THIRD_PARTY_NOTICES.md and SECURITY.md.
+Independently authored source, documentation and images are dedicated under CC0 1.0 to the extent of the distributor's rights; third-party rights remain unchanged. Use is at the user's own risk, with no warranty or liability to the greatest extent permitted by law. See DISCLAIMER.md; mandatory liabilities are not excluded. Bundled dependency licenses and notices are inside the app. Root tools and LG firmware are not bundled. See THIRD_PARTY_NOTICES.md and SECURITY.md.

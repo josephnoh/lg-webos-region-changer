@@ -15,5 +15,7 @@ PYINSTALLER_CONFIG_DIR="$PWD/build/$ARCH/pyinstaller-cache" arch "-$ARCH" "$PYTH
   --osx-bundle-identifier org.webosregionchanger.app \
   --workpath "build/$ARCH/work" --specpath "build/$ARCH" --distpath "dist/$ARCH" \
   --add-data "$PWD/build/$ARCH/licenses:licenses" \
-  --add-data "$PWD/README_KR.md:." --add-data "$PWD/README.md:." app.py
+  --add-data "$PWD/README_KR.md:." --add-data "$PWD/README.md:." \
+  --add-data "$PWD/README_EN.md:." --add-data "$PWD/DISCLAIMER.md:." \
+  --add-data "$PWD/LICENSE:." --add-data "$PWD/docs:docs" --add-data "$PWD/screenshots:screenshots" app.py
 scripts/package_macos.sh "$ARCH"

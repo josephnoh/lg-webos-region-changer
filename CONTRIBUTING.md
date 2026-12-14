@@ -16,3 +16,5 @@ scripts/run_demo.sh
 GUI smoke scripts under `scripts/` use the in-memory simulator and must not contact a real TV. Build previews manually through GitHub Actions or `scripts/build_macos.sh`. Keep binaries out of Git history; attach verified previews to Releases. Root tool source and LG firmware are not bundled.
 
 For a new compatibility entry, provide sanitized model/version, exact getter/setter response shapes, before/after country and SDX evidence, and physical read-only testing first. Do not generalize a successful command on one model to every webOS TV.
+
+Independently authored contributions should be provided under CC0-1.0. Submit only material you have authority to dedicate; identify third-party material separately and preserve its original license/notice. This project does not claim third-party rights. See LICENSE and DISCLAIMER.md.

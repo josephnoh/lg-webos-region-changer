@@ -1,6 +1,6 @@
 # Third-party components
 
-Original application code: MIT. LG and webOS are their respective owners' trademarks. This project is independent of LG Electronics.
+Independently authored application code, documentation and images: CC0 1.0, to the extent the distributor holds those rights. Third-party material remains under its original licenses; the CC0 dedication does not waive another party's rights. LG and webOS are their respective owners' trademarks. This project is independent of LG Electronics.
 
 The app uses dynamically linked PySide6 / Qt (LGPL-3.0 and component-specific licenses), shiboken6 (LGPL), Paramiko (LGPL-2.1), cryptography (Apache-2.0 OR BSD-3-Clause), bcrypt (Apache-2.0), PyNaCl (Apache-2.0), CFFI, pycparser, Python, and their dependencies. The build records the installed runtime requirement closure, versions and available license metadata in `licenses/inventory.json`; this is not a complete inventory of native code in the final executable. License identifiers can change between dependency versions: use the matching collected texts rather than assuming CFFI or pycparser use a particular license.
 
