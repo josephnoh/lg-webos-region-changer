@@ -1,0 +1,10 @@
+{
+  "version": "6.10.1",
+  "modules": [
+    "qtbase",
+    "qtsvg",
+    "qtimageformats"
+  ],
+  "upstream": "https://code.qt.io/qt/",
+  "modified": false
+}

@@ -1,0 +1,16 @@
+{
+  "component": "OpenSSL",
+  "version": "3.6.3",
+  "files": [
+    {
+      "file": "LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.6.3/LICENSE.txt",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a"
+    },
+    {
+      "file": "AUTHORS.md",
+      "url": "https://raw.githubusercontent.com/openssl/openssl/openssl-3.6.3/AUTHORS.md",
+      "sha256": "b9f638dfc06b59c2d3b808186c3b30f713805a5db390f5b77b1703ac58acb83e"
+    }
+  ]
+}

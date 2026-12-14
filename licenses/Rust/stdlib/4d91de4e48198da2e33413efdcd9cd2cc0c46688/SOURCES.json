@@ -1,0 +1,21 @@
+{
+  "component": "Rust standard library",
+  "version": "4d91de4e48198da2e33413efdcd9cd2cc0c46688",
+  "files": [
+    {
+      "file": "LICENSE-APACHE",
+      "url": "https://raw.githubusercontent.com/rust-lang/rust/4d91de4e48198da2e33413efdcd9cd2cc0c46688/LICENSE-APACHE",
+      "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+    },
+    {
+      "file": "LICENSE-MIT",
+      "url": "https://raw.githubusercontent.com/rust-lang/rust/4d91de4e48198da2e33413efdcd9cd2cc0c46688/LICENSE-MIT",
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    {
+      "file": "COPYRIGHT",
+      "url": "https://raw.githubusercontent.com/rust-lang/rust/4d91de4e48198da2e33413efdcd9cd2cc0c46688/COPYRIGHT",
+      "sha256": "252b04f034f7383e09401dc700c8b933e3e38818eaa8b2f09dd247542be92292"
+    }
+  ]
+}

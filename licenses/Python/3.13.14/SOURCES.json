@@ -1,0 +1,11 @@
+{
+  "component": "CPython",
+  "version": "3.13.14",
+  "files": [
+    {
+      "file": "History-and-License.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.13.14/Doc/license.rst",
+      "sha256": "62f2c9c2c75d511170eb464ad5f83b78cc1f37eb2eb49c2846c9aa6c4557ee99"
+    }
+  ]
+}

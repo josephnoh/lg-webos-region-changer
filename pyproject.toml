@@ -1,0 +1,8 @@
+[project]
+name = "lg-webos-region-changer"
+version = "0.1.1"
+requires-python = ">=3.11"
+description = "Experimental GUI for LG webOS service country management"
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
