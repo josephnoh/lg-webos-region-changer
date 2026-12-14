@@ -94,6 +94,7 @@ def test_changed_pin_blocks_authentication(tools, monkeypatch, key):
     assert client._known_hosts is None
 
 
+@pytest.mark.skipif(not hasattr(legacy.os, 'O_NOFOLLOW'), reason='POSIX secure temporary-file contract; the legacy backend is macOS-only')
 @pytest.mark.parametrize('port,host_field', [(22, '192.168.1.20'), (9922, '[192.168.1.20]:9922')])
 def test_pinned_trust_flags_regeneration_and_writable_key(tools, monkeypatch, key, tmp_path, port, host_field):
     before = (paramiko.Transport._preferred_keys, paramiko.Transport._preferred_pubkeys)
@@ -134,6 +135,7 @@ def test_pinned_trust_flags_regeneration_and_writable_key(tools, monkeypatch, ke
     assert before == (paramiko.Transport._preferred_keys, paramiko.Transport._preferred_pubkeys)
 
 
+@pytest.mark.skipif(not hasattr(legacy.os, 'O_NOFOLLOW'), reason='POSIX secure temporary-file contract; the legacy backend is macOS-only')
 def test_server_change_after_scan_still_uses_strict_pin(tools, monkeypatch, key):
     def execute(args, *unused):
         if args[0] == legacy.KEYSCAN:
