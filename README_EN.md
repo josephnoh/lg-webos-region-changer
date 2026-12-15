@@ -1,8 +1,10 @@
 # LG webOS Region Changer
 
-A standalone macOS app for inspecting an LG webOS TV and changing its **service country** through Configd and SDX using an existing, authorized root SSH connection. [한국어](README.md)
+I put this macOS app together while changing the service country on my imported LG TV. I wanted to reuse the steps through a GUI instead of entering the same terminal commands each time. The app uses Configd and SDX with an existing, authorized root SSH connection. [한국어](README.md)
 
-**Version 0.1.1 is an experimental preview.** Real-TV discovery and public model identification succeeded; root SSH refused the connection. Authenticated inspection, a country change, restoration and reboot persistence have **not been validated with this app on physical hardware**. The current change gate is limited to **65SK9000PUA / webOS 4.4.3 / firmware 05.50.70 → South Korea (KR/KOR)**, based on earlier owner-reported API results. Root support for a TV does not establish support for this app's country changes.
+I verified the Configd/SDX commands on my **65SK9000PUA / webOS 4.4.3 / firmware 05.50.70**, including KR/KOR settings and `KR.lgtvsdp.com`. That command result is separate from testing the GUI app.
+
+**Version 0.1.1 is an experimental preview.** Real-TV discovery and public model identification succeeded, but root SSH refused the connection. I have **not completed authenticated inspection, a country change, restoration or reboot-persistence validation with this app on physical hardware**. The change gate is restricted to that exact model/version and South Korea (KR/KOR). Upstream root support does not expand the app's country-change support.
 
 [Download the preview](https://github.com/josephnoh/lg-webos-region-changer/releases/tag/v0.1.1) · [Installation and TV preparation](docs/installation.md) · [Validation status](docs/validation.md) · [Recovery](docs/recovery.md)
 
